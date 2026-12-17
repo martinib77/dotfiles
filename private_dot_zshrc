@@ -82,3 +82,6 @@ fi
 # activación de mise
 eval "$(mise activate zsh)"
 
+# definicion de alias
+alias project-clean-all='find . -type d \( -name bin -o -name obj -o -name node_modules \) -prune -exec rm -rf {} +'
+
